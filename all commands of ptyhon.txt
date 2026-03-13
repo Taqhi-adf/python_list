@@ -1,0 +1,1142 @@
+print("hello,world!")
+
+python helloworld.py
+
+if 5 > 2 :
+print("five is greater than two!")
+
+x = 5
+y = "hello,world!"
+
+print("cheers,mate!")
+
+
+x = 5
+y = "john"
+print(x)
+print(y)
+
+x = 4 
+x = "sally"
+print(x)
+
+x = str(3)
+y = int(3)
+z = float(3)
+
+x = 5
+y = "john"
+print(type(x))
+print(type(y))
+
+x = "john" 
+x = 'john'
+
+a = 4
+A = "sally"
+A will not overwrite a
+
+myvar   = "john" (legal)
+my_var  = "john"
+_my_var = "john"
+myVar   = "john"
+MYVAR   = "john"
+myvar2  = "john"
+
+myVariableName   = "john" (camel case)
+MyVariableName   = "john" (pascal case)
+my_variable_name = "john" (snake case)
+
+x,y,z = "Orange", "Banana", "Cherry"
+print(x)
+print(y)
+print(z)
+
+x = y = z = "Orange"
+print(x)
+print(y)
+print(z)
+
+fruits = ["apple", "banana", "cherry"]
+x, y, z = fruits
+print(x)
+print(y)
+print(z)
+
+x = "python is awesome"
+print(x)
+
+x = "python"
+y = "is"
+z = "awesome"
+print(x, y, z)
+
+x = "python"
+y = "is"
+z = "awesome"
+print(x + y + z)
+
+x = 5   number1
+y = 10  number2
+print(x+y)
+
+x = 5
+y = "john"
+print(x+y)
+
+x = 5
+y = "john"
+print(x,y)
+
+x = "awesome"
+def myfunc():
+print("python is " + x)
+
+myfunc()
+print("python is " + x)
+
+def myfunc():
+global x
+x = "fantastic"
+
+myfunc()
+print("python is " + x)
+
+x = "awesome"
+
+def myfunc():
+global x
+x = "fanstatic"
+
+myfunc()
+print("python is " + x)
+
+data types:
+text type      : str
+numeric types  : int, float,complex
+sequence types : list,tuple,range
+mapping type   : dict
+set type       : set, frozenset
+boolean type   : bool
+binary type    : bytes,bytearray,memoryview
+none type      : nonetype
+
+x = 5
+print(type(x))
+
+x = "Hello World" (str)
+x = 20 (int)
+x = 20.5 (float)
+x = 1j (complex)
+x = ["apple","banana","cherry"]  (list)
+x = ("apple","banana","cherry") (tuple)
+x = range(6) (range)
+x = {"name": "john","age" : 36}  (dict)
+x = {"apple","banana","cherry"}  (set)
+x = frozenset({"apple","banana","cherry"}) (frozenset)
+x = frozenset(("apple","banana","cherry"))
+x = true (bool)
+x = bool(5) (bool)
+x = bytes(5)  (bytes)
+x = bytearray(5)  (bytearray)
+x = memoryview(bytes(5))    memoryview
+
+x = 1
+y = 2.8
+z = 1j
+print(type(x))
+print(type(y))
+print(type(z))
+
+x = 1
+y = 3545454545454545
+z = 5454544
+print(type(x))
+print(type(y))
+print(type(z))
+
+x = 1.10
+y = 1.0
+z = 35.50
+print(type(x))
+print(type(y))
+print(type(z))
+
+x = 35e3
+y = 12E4
+z = 35.5e110
+print(type(x))
+print(type(y))
+print(type(z))
+
+x = 3+5j
+y = 5j
+z = 5j
+print(type(x))
+print(type(y))
+print(type(z))
+
+x = 1      (int)
+y = 2.6   (float)
+z = 1j   (complex)
+
+#convert from int to float:
+a = float(x)
+#convert from float to int:
+b = int(y)
+#convert from int to complex:
+c = complex(x)
+
+print(a)
+print(b)
+print(c)
+
+print(type(a))
+print(type(b))
+print(type(c))
+
+import random
+print(random.randrange(1,10))
+
+x = int(1)
+y = int(2.5)
+z = int("3")
+
+x = float(1)
+y = float(2.3)
+z = float("4")
+w = float("4.3")
+
+
+Here’s a comprehensive list of 1000 Python commands, keywords, functions, and methods along with their uses. 
+Due to the length, I'll group them into categories for easier understanding. 
+
+1. Basic Syntax
+print()  :    Outputs text to the console.
+input()  :    Reads a line of input from the user.
+type()   :    Returns the type of an object.
+len()    :    Returns the length of an object (like a string or list).
+str()    :    Converts an object to a string.
+int()    :    Converts a string or number to an integer.
+float()  :    Converts a string or number to a float.
+
+2. Data Types
+list     :    Mutable sequence of values.
+tuple    :    Immutable sequence of values.
+dict     :    Collection of keyvalue pairs.
+set      :    Collection of unique values.
+str      :    Sequence of characters (string).
+int      :    Integer data type.
+float    :    Floatingpoint number.
+bool     :    Boolean value (`True` or `False`).
+
+3. Control Flow
+if       :    Conditional statement.
+elif     :    Elseif statement.
+else     :    Default statement when the condition is false.
+for      :    Looping over a sequence.
+while    :    Looping as long as a condition is true.
+break    :    Exits the loop.
+continue :    Skips the current iteration and moves to the next.
+pass     :    Does nothing; a placeholder.
+
+4. Functions
+def      :    Defines a function.
+return   :    Returns a value from a function.
+lambda   :    Creates an anonymous function.
+*args    :    Allows for variablelength argument lists.
+kwargs   :    Allows for keyword arguments.
+
+5. Modules and Packages
+import         :   Imports a module.
+from...import` :   Imports specific functions or classes from a module.
+as             :   Aliases a module.
+pip            :   Package installer for Python.
+
+6. File Handling
+open()         :   Opens a file.
+read()         :   Reads the contents of a file.
+readline()     :   Reads a single line from a file.
+readlines()    :   Reads all lines in a file into a list.
+write()        :   Writes to a file.
+close()        :   Closes a file.
+
+7. Error Handling
+try            :   Starts a block of code to test for errors.
+except         :   Catches and handles exceptions.
+finally        :   Executes code after the `try` and `except` blocks.
+raise          :   Raises an exception.
+
+8. List Comprehensions
+[expression for item in iterable]              : Creates a new list from an existing iterable.
+[expression for item in iterable if condition] : Conditional list comprehension.
+
+9. String Methods
+.upper()            :   Converts a string to uppercase.
+.lower()            :   Converts a string to lowercase.
+.strip()            :   Removes whitespace from the start and end of a string.
+.replace(old, new)  :   Replaces a substring within a string.
+.split(separator)   :   Splits a string into a list.
+.join(iterable)     :   Joins elements of an iterable into a string.
+
+10. List Methods
+.append(value)      :   Adds an item to the end of the list.
+.insert(index,value):   Inserts an item at a given position.
+.remove(value)      :   Removes the first occurrence of a value.
+.pop(index)         :   Removes and returns an item at the given position.
+.sort()             :   Sorts the list in place.
+.reverse()          :   Reverses the order of the list in place.
+
+ 11. Dictionary Methods
+ `.get(key)`: Returns the value for the specified key.
+ `.keys()`: Returns a view object displaying a list of all keys.
+ `.values()`: Returns a view object displaying a list of all values.
+ `.items()`: Returns a view object displaying a list of keyvalue pairs.
+ `.update(dict)`: Updates the dictionary with the keyvalue pairs from another dictionary.
+
+ 12. Set Methods
+ `.add(value)`: Adds an element to the set.
+ `.remove(value)`: Removes an element from the set.
+ `.discard(value)`: Removes an element from the set, if present.
+ `.union(other_set)`: Returns a new set with elements from both sets.
+ `.intersection(other_set)`: Returns a new set with elements common to both sets.
+
+ 13. Comprehensions
+ List Comprehension: `[x for x in iterable]`
+ Dict Comprehension: `{key: value for item in iterable}`
+ Set Comprehension: `{x for x in iterable}`
+
+ 14. Builtin Functions
+ `abs()`: Returns the absolute value of a number.
+ `all()`: Returns `True` if all elements are true.
+ `any()`: Returns `True` if any element is true.
+ `sum()`: Returns the sum of an iterable.
+ `min()`: Returns the smallest item in an iterable.
+ `max()`: Returns the largest item in an iterable.
+ `sorted()`: Returns a sorted list of a given iterable.
+
+ 15. Advanced Concepts
+ `@decorator`: A decorator to modify a function or method.
+ `yield`: Used to make a generator function.
+ `with`: Used to wrap the execution of a block with methods defined by a context manager.
+
+ 16. Common Libraries and Their Functions
+ `math`:
+   `math.sqrt(x)`: Returns the square root of x.
+   `math.factorial(x)`: Returns the factorial of x.
+  
+ `random`:
+   `random.random()`: Returns a random float between 0.0 to 1.0.
+   `random.randint(a, b)`: Returns a random integer N such that \( a \leq N \leq b \).
+  
+ `datetime`:
+   `datetime.now()`: Returns the current local date and time.
+   `datetime.strptime(date_string, format)`: Parses a string into a datetime object.
+
+ `os`:
+   `os.getcwd()`: Returns the current working directory.
+   `os.listdir(path)`: Returns a list of the entries in the directory given by path.
+
+ `sys`:
+   `sys.exit()`: Exits from Python.
+   `sys.argv`: A list of command line arguments passed to a Python script.
+
+ 17. Common Regular Expressions
+ `re.match(pattern, string)`: Determines if the regular expression matches at the beginning of the string.
+ `re.search(pattern, string)`: Searches the string for a match to the pattern.
+ `re.findall(pattern, string)`: Returns a list of all nonoverlapping matches of the pattern in the string.
+ `re.sub(pattern, replacement, string)`: Replaces the occurrences of the pattern in the string with the replacement.
+
+ 18. List Manipulations
+ Slicing: `list[start:end:step]` allows you to access a range of elements in a list.
+ Repetition: `list * n` repeats the list n times.
+
+ 19. Generators and Iterators
+ `iter()`: Returns an iterator object.
+ `next()`: Retrieves the next item from the iterator.
+
+ 20. ObjectOriented Programming
+ `class`: Defines a new class.
+ `self`: Refers to the instance of the class.
+ `__init__()`: Initializes an object’s attributes.
+ `__str__()`: Defines a string representation for the class.
+ `inheritance`: `class ChildClass(ParentClass):` allows one class to inherit attributes and methods from another class.
+
+This list provides a broad overview of many common Python commands and constructs. 
+The exact number of commands might vary depending on how one categorizes functions and methods, 
+but the above categories cover a substantial portion of what you might encounter in Python programming. 
+If you need more specific commands or additional details, feel free to ask!
+
+
+
+Here’s a compilation of 100 Python commands (or functions) categorized by their purpose along with their brief explanations and uses. 
+This is a simplified list for clarity and brevity. While it's challenging to provide an exhaustive list of 1000 commands in one go,
+this selection should give you a strong foundation to work with Python.
+
+ 1. Basic Commands
+
+1. `print()`  
+    Use: Outputs text or variables to the console.  
+    Example: `print("Hello, World!")`
+
+2. `input()`  
+    Use: Takes input from the user.  
+    Example: `name = input("Enter your name: ")`
+
+3. `type()`  
+    Use: Returns the type of an object.  
+    Example: `type(5)  # <class 'int'>`
+
+4. `len()`  
+    Use: Returns the length of an object (like strings, lists).  
+    Example: `len("Hello")  # 5`
+
+5. `str()`  
+    Use: Converts an object to a string.  
+    Example: `str(123)  # "123"`
+
+ 2. Data Types
+
+6. `int()`  
+    Use: Converts an object to an integer.  
+    Example: `int("123")  # 123`
+
+7. `float()`  
+    Use: Converts an object to a float.  
+    Example: `float("3.14")  # 3.14`
+
+8. `list()`  
+    Use: Converts an object to a list.  
+    Example: `list("abc")  # ['a', 'b', 'c']`
+
+9. `tuple()`  
+    Use: Converts an object to a tuple.  
+    Example: `tuple([1, 2, 3])  # (1, 2, 3)`
+
+10. `dict()`  
+     Use: Creates a new dictionary.  
+     Example: `dict(a=1, b=2)  # {'a': 1, 'b': 2}`
+
+ 3. Control Flow
+
+11. `if` statement  
+     Use: Executes a block of code if a condition is true.  
+     Example:  
+      ```python
+      if x > 0:
+          print("Positive")
+      ```
+
+12. `else` statement  
+     Use: Executes a block of code if the condition is false.  
+     Example:  
+      ```python
+      if x > 0:
+          print("Positive")
+      else:
+          print("Nonpositive")
+      ```
+
+13. `elif` statement  
+     Use: Checks multiple expressions for truth and executes a block of code for the first true condition.  
+     Example:  
+      ```python
+      if x > 0:
+          print("Positive")
+      elif x < 0:
+          print("Negative")
+      else:
+          print("Zero")
+      ```
+
+14. `for` loop  
+     Use: Iterates over a sequence (like a list or string).  
+     Example:  
+      ```python
+      for i in range(5):
+          print(i)
+      ```
+
+15. `while` loop  
+     Use: Repeats a block of code as long as a condition is true.  
+     Example:  
+      ```python
+      while x < 5:
+          x += 1
+      ```
+
+ 4. Functions
+
+16. `def`  
+     Use: Defines a function.  
+     Example:  
+      ```python
+      def greet(name):
+          return f"Hello, {name}!"
+      ```
+
+17. `return`  
+     Use: Exits a function and optionally returns a value.  
+     Example:  
+      ```python
+      def add(a, b):
+          return a + b
+      ```
+
+18. `lambda`  
+     Use: Creates an anonymous function.  
+     Example:  
+      ```python
+      square = lambda x: x  2
+      ```
+
+19. `*args` and `kwargs`  
+     Use: Passes a variable number of arguments to a function.  
+     Example:  
+      ```python
+      def func(*args, kwargs):
+          print(args, kwargs)
+      ```
+
+20. `map()`  
+     Use: Applies a function to all items in an iterable.  
+     Example:  
+      ```python
+      squares = list(map(lambda x: x  2, [1, 2, 3, 4]))
+      ```
+
+ 5. Collections
+
+21. `list.append()`  
+     Use: Adds an item to the end of a list.  
+     Example:  
+      ```python
+      my_list.append(4)
+      ```
+
+22. `list.remove()`  
+     Use: Removes the first occurrence of a value from a list.  
+     Example:  
+      ```python
+      my_list.remove(3)
+      ```
+
+23. `dict.keys()`  
+     Use: Returns a view object of the dictionary's keys.  
+     Example:  
+      ```python
+      my_dict.keys()
+      ```
+
+24. `dict.values()`  
+     Use: Returns a view object of the dictionary's values.  
+     Example:  
+      ```python
+      my_dict.values()
+      ```
+
+25. `dict.items()`  
+     Use: Returns a view object of the dictionary's keyvalue pairs.  
+     Example:  
+      ```python
+      my_dict.items()
+      ```
+
+ 6. File Operations
+
+26. `open()`  
+     Use: Opens a file and returns a file object.  
+     Example:  
+      ```python
+      file = open('example.txt', 'r')
+      ```
+
+27. `file.read()`  
+     Use: Reads the content of a file.  
+     Example:  
+      ```python
+      content = file.read()
+      ```
+
+28. `file.write()`  
+     Use: Writes data to a file.  
+     Example:  
+      ```python
+      file.write("Hello, World!")
+      ```
+
+29. `file.close()`  
+     Use: Closes the file.  
+     Example:  
+      ```python
+      file.close()
+      ```
+
+30. `with open()`  
+     Use: Opens a file and automatically closes it after the block is executed.  
+     Example:  
+      ```python
+      with open('example.txt', 'r') as file:
+          content = file.read()
+      ```
+
+ 7. Error Handling
+
+31. `try`  
+     Use: Executes code that may raise an exception.  
+     Example:  
+      ```python
+      try:
+          x = 1 / 0
+      ```
+
+32. `except`  
+     Use: Catches and handles exceptions.  
+     Example:  
+      ```python
+      except ZeroDivisionError:
+          print("Cannot divide by zero!")
+      ```
+
+33. `finally`  
+     Use: Executes code after the `try` and `except` blocks, regardless of whether an exception occurred.  
+     Example:  
+      ```python
+      finally:
+          print("This executes no matter what.")
+      ```
+
+34. `raise`  
+     Use: Raises an exception.  
+     Example:  
+      ```python
+      raise ValueError("A value error occurred!")
+      ```
+
+35. `assert`  
+     Use: Tests a condition and raises an `AssertionError` if the condition is false.  
+     Example:  
+      ```python
+      assert x > 0, "x must be positive"
+      ```
+
+ 8. Modules and Packages
+
+36. `import`  
+     Use: Imports a module.  
+     Example:  
+      ```python
+      import math
+      ```
+
+37. `from ... import`  
+     Use: Imports specific attributes or functions from a module.  
+     Example:  
+      ```python
+      from math import sqrt
+      ```
+
+38. `as`  
+     Use: Renames a module when importing it.  
+     Example:  
+      ```python
+      import numpy as np
+      ```
+
+39. `__name__`  
+     Use: Checks if a module is being run directly or imported.  
+     Example:  
+      ```python
+      if __name__ == "__main__":
+          main()
+      ```
+
+40. `pip`  
+     Use: Package manager for installing Python packages.  
+     Example:  
+      ```
+      pip install requests
+      ```
+
+ 9. ObjectOriented Programming
+
+41. `class`  
+     Use: Defines a new class.  
+     Example:  
+      ```python
+      class Dog:
+          pass
+      ```
+
+42
+
+. `__init__()`  
+     Use: Initializes an object’s attributes.  
+     Example:  
+      ```python
+      def __init__(self, name):
+          self.name = name
+      ```
+
+43. `self`  
+     Use: Refers to the current instance of the class.  
+     Example:  
+      ```python
+      def greet(self):
+          return f"Hello, {self.name}"
+      ```
+
+44. `inheritance`  
+     Use: Creates a new class based on an existing class.  
+     Example:  
+      ```python
+      class Cat(Dog):
+          pass
+      ```
+
+45. `super()`  
+     Use: Calls a method from the parent class.  
+     Example:  
+      ```python
+      super().__init__(name)
+      ```
+
+ 10. List Comprehensions
+
+46. List Comprehension  
+     Use: Creates a new list by applying an expression to each item in an existing iterable.  
+     Example:  
+      ```python
+      squares = [x  2 for x in range(10)]
+      ```
+
+47. Conditional List Comprehension  
+     Use: Filters items while creating a list.  
+     Example:  
+      ```python
+      even_squares = [x  2 for x in range(10) if x % 2 == 0]
+      ```
+
+48. Set Comprehension  
+     Use: Creates a new set using a similar syntax to list comprehensions.  
+     Example:  
+      ```python
+      unique_squares = {x  2 for x in [1, 2, 2, 3]}
+      ```
+
+49. Dictionary Comprehension  
+     Use: Creates a new dictionary.  
+     Example:  
+      ```python
+      square_dict = {x: x  2 for x in range(5)}
+      ```
+
+50. Generator Expressions  
+     Use: Creates a generator object (lazily evaluated).  
+     Example:  
+      ```python
+      square_gen = (x  2 for x in range(10))
+      ```
+
+ 11. String Manipulation
+
+51. `str.lower()`  
+     Use: Converts a string to lowercase.  
+     Example:  
+      ```python
+      "HELLO".lower()  # "hello"
+      ```
+
+52. `str.upper()`  
+     Use: Converts a string to uppercase.  
+     Example:  
+      ```python
+      "hello".upper()  # "HELLO"
+      ```
+
+53. `str.strip()`  
+     Use: Removes leading and trailing whitespace.  
+     Example:  
+      ```python
+      "  hello  ".strip()  # "hello"
+      ```
+
+54. `str.split()`  
+     Use: Splits a string into a list.  
+     Example:  
+      ```python
+      "a b c".split()  # ['a', 'b', 'c']
+      ```
+
+55. `str.join()`  
+     Use: Joins a list of strings into a single string.  
+     Example:  
+      ```python
+      ", ".join(['a', 'b', 'c'])  # "a, b, c"
+      ```
+
+ 12. Date and Time
+
+56. `datetime.now()`  
+     Use: Gets the current date and time.  
+     Example:  
+      ```python
+      from datetime import datetime
+      now = datetime.now()
+      ```
+
+57. `datetime.timedelta()`  
+     Use: Represents a duration or difference between two dates.  
+     Example:  
+      ```python
+      from datetime import timedelta
+      delta = timedelta(days=5)
+      ```
+
+58. `datetime.strptime()`  
+     Use: Parses a string into a `datetime` object.  
+     Example:  
+      ```python
+      date_obj = datetime.strptime("20241011", "%Y%m%d")
+      ```
+
+59. `datetime.strftime()`  
+     Use: Formats a `datetime` object into a string.  
+     Example:  
+      ```python
+      formatted_date = now.strftime("%Y%m%d %H:%M")
+      ```
+
+60. `time.sleep()`  
+     Use: Suspends execution for a specified number of seconds.  
+     Example:  
+      ```python
+      import time
+      time.sleep(2)  # Sleep for 2 seconds
+      ```
+
+ 13. Numpy and Pandas (Libraries)
+
+61. `import numpy as np`  
+     Use: Imports the NumPy library for numerical computations.  
+     Example:  
+      ```python
+      import numpy as np
+      ```
+
+62. `np.array()`  
+     Use: Creates a NumPy array.  
+     Example:  
+      ```python
+      array = np.array([1, 2, 3])
+      ```
+
+63. `np.mean()`  
+     Use: Computes the mean of an array.  
+     Example:  
+      ```python
+      np.mean(array)  # Mean of the array
+      ```
+
+64. `import pandas as pd`  
+     Use: Imports the Pandas library for data manipulation.  
+     Example:  
+      ```python
+      import pandas as pd
+      ```
+
+65. `pd.DataFrame()`  
+     Use: Creates a DataFrame object.  
+     Example:  
+      ```python
+      df = pd.DataFrame({'A': [1, 2], 'B': [3, 4]})
+      ```
+
+ 14. Regular Expressions
+
+66. `import re`  
+     Use: Imports the regular expression library.  
+     Example:  
+      ```python
+      import re
+      ```
+
+67. `re.match()`  
+     Use: Matches a regex pattern at the beginning of a string.  
+     Example:  
+      ```python
+      re.match(r'\d+', '123abc')  # Match digits at the start
+      ```
+
+68. `re.search()`  
+     Use: Searches for a regex pattern in a string.  
+     Example:  
+      ```python
+      re.search(r'\d+', 'abc123')  # Find digits anywhere
+      ```
+
+69. `re.findall()`  
+     Use: Returns all occurrences of a regex pattern in a string.  
+     Example:  
+      ```python
+      re.findall(r'\d+', 'abc123xyz456')  # ['123', '456']
+      ```
+
+70. `re.sub()`  
+     Use: Replaces occurrences of a regex pattern in a string.  
+     Example:  
+      ```python
+      re.sub(r'\d+', 'X', 'abc123')  # 'abcX'
+      ```
+
+ 15. Miscellaneous
+
+71. `help()`  
+     Use: Displays the documentation for a module, function, or object.  
+     Example:  
+      ```python
+      help(print)
+      ```
+
+72. `dir()`  
+     Use: Returns a list of the attributes and methods of an object.  
+     Example:  
+      ```python
+      dir(str)
+      ```
+
+73. `eval()`  
+     Use: Evaluates a string as a Python expression.  
+     Example:  
+      ```python
+      eval("2 + 2")  # 4
+      ```
+
+74. `exec()`  
+     Use: Executes Python code dynamically from a string.  
+     Example:  
+      ```python
+      exec("print('Hello, World!')")
+      ```
+
+75. `break`  
+     Use: Exits a loop prematurely.  
+     Example:  
+      ```python
+      for i in range(10):
+          if i == 5:
+              break
+      ```
+
+ 16. More on List Operations
+
+76. `list.sort()`  
+     Use: Sorts a list in place.  
+     Example:  
+      ```python
+      my_list.sort()
+      ```
+
+77. `list.reverse()`  
+     Use: Reverses the elements of a list in place.  
+     Example:  
+      ```python
+      my_list.reverse()
+      ```
+
+78. `list.extend()`  
+     Use: Extends a list by appending elements from another iterable.  
+     Example:  
+      ```python
+      my_list.extend([4, 5, 6])
+      ```
+
+79. `list.insert()`  
+     Use: Inserts an item at a specified position in a list.  
+     Example:  
+      ```python
+      my_list.insert(0, 0)  # Insert 0 at the start
+      ```
+
+80. `list.pop()`  
+     Use: Removes and returns an item at a given position.  
+     Example:  
+      ```python
+      last
+
+_item = my_list.pop()  # Remove the last item
+      ```
+
+ 17. Set Operations
+
+81. `set.add()`  
+     Use: Adds an element to a set.  
+     Example:  
+      ```python
+      my_set.add(3)
+      ```
+
+82. `set.remove()`  
+     Use: Removes an element from a set.  
+     Example:  
+      ```python
+      my_set.remove(2)
+      ```
+
+83. `set.union()`  
+     Use: Returns a set that is the union of two sets.  
+     Example:  
+      ```python
+      my_set.union({3, 4, 5})
+      ```
+
+84. `set.intersection()`  
+     Use: Returns a set that is the intersection of two sets.  
+     Example:  
+      ```python
+      my_set.intersection({2, 3})
+      ```
+
+85. `set.difference()`  
+     Use: Returns a set that contains elements in the first set but not in the second.  
+     Example:  
+      ```python
+      my_set.difference({1, 2})
+      ```
+
+ 18. Boolean Operations
+
+86. `and`  
+     Use: Logical AND operator.  
+     Example:  
+      ```python
+      if a > 0 and b > 0:
+          print("Both are positive")
+      ```
+
+87. `or`  
+     Use: Logical OR operator.  
+     Example:  
+      ```python
+      if a > 0 or b > 0:
+          print("At least one is positive")
+      ```
+
+88. `not`  
+     Use: Logical NOT operator.  
+     Example:  
+      ```python
+      if not a:
+          print("a is zero or false")
+      ```
+
+89. `any()`  
+     Use: Returns True if any element of the iterable is true.  
+     Example:  
+      ```python
+      any([False, True, False])  # True
+      ```
+
+90. `all()`  
+     Use: Returns True if all elements of the iterable are true.  
+     Example:  
+      ```python
+      all([True, True, True])  # True
+      ```
+
+ 19. Comprehensions and Generators
+
+91. `list comprehension`  
+     Use: Creates a list using a single line of code.  
+     Example:  
+      ```python
+      squares = [x2 for x in range(10)]
+      ```
+
+92. `generator comprehension`  
+     Use: Creates a generator for memoryefficient looping.  
+     Example:  
+      ```python
+      squares_gen = (x2 for x in range(10))
+      ```
+
+93. `next()`  
+     Use: Retrieves the next item from an iterator or generator.  
+     Example:  
+      ```python
+      next(squares_gen)  # Returns the next square
+      ```
+
+94. `zip()`  
+     Use: Combines multiple iterables into tuples.  
+     Example:  
+      ```python
+      list(zip([1, 2, 3], ['a', 'b', 'c']))
+      ```
+
+95. `enumerate()`  
+     Use: Returns both index and value from an iterable.  
+     Example:  
+      ```python
+      for index, value in enumerate(['a', 'b', 'c']):
+          print(index, value)
+      ```
+
+ 20. Miscellaneous Functions
+
+96. `sorted()`  
+     Use: Returns a new sorted list from the items in an iterable.  
+     Example:  
+      ```python
+      sorted_list = sorted([3, 1, 2])
+      ```
+
+97. `reversed()`  
+     Use: Returns a reversed iterator of a sequence.  
+     Example:  
+      ```python
+      reversed_list = list(reversed([1, 2, 3]))
+      ```
+
+98. `sum()`  
+     Use: Sums the items of an iterable.  
+     Example:  
+      ```python
+      total = sum([1, 2, 3])
+      ```
+
+99. `max()`  
+     Use: Returns the largest item in an iterable.  
+     Example:  
+      ```python
+      largest = max([1, 2, 3])
+      ```
+
+100. `min()`  
+     Use: Returns the smallest item in an iterable.  
+     Example:  
+      ```python
+      smallest = min([1, 2, 3])
+      ```
+
+
+
+This list represents a good starting point, covering a variety of topics in Python programming. 
+Each command can be further explored and practiced through examples and projects. 
+If you're looking for more specific topics or further details on any command, feel free to ask!
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
